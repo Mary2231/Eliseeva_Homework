@@ -1,2 +1,2 @@
 # sorting-algorithms
-Задание 1
+Задания
